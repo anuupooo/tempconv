@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>🌡️ Temperature Converter</h1>
+    <p class="sub">Celsius · Fahrenheit · Kelvin</p>
+
+    <form id="form" novalidate>
+      <label for="value">Temperature</label>
+      <input id="value" type="number" step="any" placeholder="e.g. 25" autofocus required>
+
+      <span class="label">Original unit</span>
+      <div class="units" role="radiogroup" aria-label="Original unit">
+        <label><input type="radio" name="unit" value="C" checked><span>Celsius</span></label>
+        <label><input type="radio" name="unit" value="F"><span>Fahrenheit</span></label>
+        <label><input type="radio" name="unit" value="K"><span>Kelvin</span></label>
+      </div>
+
+      <button type="submit">Convert</button>
+    </form>
+
+    <p id="error" class="error" role="alert" hidden></p>
+
+    <section id="results" class="results" aria-live="polite" hidden>
+      <p id="summary" class="summary"></p>
+      <div id="cards" class="cards"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
